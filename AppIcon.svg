@@ -1,0 +1,33 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background with rounded corners -->
+  <rect width="1024" height="1024" rx="220" ry="220" fill="#FF6600"/>
+
+  <!-- White Y letter -->
+  <text x="512" y="680"
+        font-family="-apple-system, SF Pro Display, Helvetica Neue, Arial, sans-serif"
+        font-size="680"
+        font-weight="700"
+        fill="white"
+        text-anchor="middle">Y</text>
+
+  <!-- Sparkle star in top right -->
+  <g transform="translate(760, 260)">
+    <!-- 4-point sparkle/star -->
+    <path d="M0,-50 L12,-12 L50,0 L12,12 L0,50 L-12,12 L-50,0 L-12,-12 Z"
+          fill="white"
+          fill-opacity="0.85"/>
+  </g>
+
+  <!-- Small additional sparkles -->
+  <g transform="translate(820, 320) scale(0.4)">
+    <path d="M0,-50 L12,-12 L50,0 L12,12 L0,50 L-12,12 L-50,0 L-12,-12 Z"
+          fill="white"
+          fill-opacity="0.6"/>
+  </g>
+
+  <g transform="translate(700, 200) scale(0.3)">
+    <path d="M0,-50 L12,-12 L50,0 L12,12 L0,50 L-12,12 L-50,0 L-12,-12 Z"
+          fill="white"
+          fill-opacity="0.5"/>
+  </g>
+</svg>
